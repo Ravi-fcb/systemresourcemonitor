@@ -565,4 +565,5 @@ This project can be useful for:
 * Understanding background threads
 * Practicing full-stack Python development
 
+.
 
